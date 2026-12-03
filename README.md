@@ -1,95 +1,66 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="media/banner-dark.svg"><img alt="Espoir Loemba, product designer and software engineer" src="media/banner-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="readme/banner-dark.svg"><img alt="Espoir Loemba, product designer and software engineer. Creator of Nexy." src="readme/banner-light.svg" width="100%"></picture>
 
-I created **[Nexy](https://github.com/NexyPy/nexy)**, a Python framework that has passed 150,000 downloads on PyPI.
+I design and build developer tools, from the architecture to the interface. I created **[Nexy](https://github.com/NexyPy/nexy)**, a Python full-stack framework, and I am building a programming language, a Python compiler and runtime, and a neuro-symbolic AI. Each project below links to its code, its releases and its CI.
 
-Around it I am building a programming language, a Python compiler and runtime, and a neuro-symbolic AI, all in the open.
-
-<a href="https://nexypy.github.io/nexy/"><picture><source media="(prefers-color-scheme: dark)" srcset="media/btn-docs-dark.svg"><img alt="Nexy documentation" src="media/btn-docs-light.svg"></picture></a> <a href="https://github.com/NexyPy"><picture><source media="(prefers-color-scheme: dark)" srcset="media/btn-github-dark.svg"><img alt="NexyPy on GitHub" src="media/btn-github-light.svg"></picture></a>
+<a href="https://nexypy.github.io/nexy/"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/btn-docs-dark.svg"><img alt="Nexy documentation" src="readme/btn-docs-light.svg"></picture></a> <a href="https://github.com/NexyPy"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/btn-github-dark.svg"><img alt="NexyPy on GitHub" src="readme/btn-github-light.svg"></picture></a>
 
 &nbsp;
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="media/cmp-before-dark.svg"><img alt="Without Nexy: two projects set up by hand. Vite settings, a dev proxy between two servers, a Python virtual environment, port management, CORS issues." src="media/cmp-before-light.svg" width="49.4%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="media/cmp-after-dark.svg"><img alt="With Nexy: uvx nexy new my-app, nexy dev, one server on one port, API documentation generated, developer bar built in." src="media/cmp-after-light.svg" width="49.4%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="readme/head-projects-dark.svg"><img alt="Projects. What I maintain, with the facts you can check. GitHub and PyPI data, 3 December 2026." src="readme/head-projects-light.svg" width="100%"></picture>
+
+**[Nexy](https://github.com/NexyPy/nexy)**: Next.js, in Python. File routes, layouts and islands, with FastAPI and Vite in one process: no second server and no CORS setup.
+
+- **License and runtime:** MIT, Python 3.12+.
+- **Releases:** v2.15.1 on 2 December 2026. 22 GitHub releases and 185 versions on PyPI since December 2024, with a `CHANGELOG.md`.
+- **Contributors:** 7 outside contributors besides me.
+- **Supply chain in CI:** CodeQL, OpenSSF Scorecard, a Socket dependency firewall and Dependabot, plus a `SECURITY.md` policy. The repository also holds an automated supply-chain audit (October 2026, covering v2.1.1).
+- **Documentation:** 12 languages, `ARCHITECTURE.md`, `QUALITY_PLAN.md` and an `llms.txt` for coding agents.
+- **Adoption:** about 37,000 PyPI downloads over the last six months, mirrors included (about 5,600 without mirrors), per [pypistats](https://pypistats.org/packages/nexy).
 
 &nbsp;
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="media/head-projects-dark.svg"><img alt="Projects. A framework, a language, a runtime and an AI." src="media/head-projects-light.svg" width="100%"></picture>
+**[Rune](https://github.com/runes-dev/rune)**: a Python compiler and runtime in Rust. It compiles `.py` ahead of time through LLVM, caches the native binary and rebuilds only what changed. Anything outside the supported subset runs on the Python interpreter.
 
-<a href="https://github.com/NexyPy/nexy"><picture><source media="(prefers-color-scheme: dark)" srcset="media/card-nexy-dark.svg"><img alt="Nexy" src="media/card-nexy-light.svg" width="49.4%"></picture></a> <a href="https://github.com/yidika-lab/yidika"><picture><source media="(prefers-color-scheme: dark)" srcset="media/card-yidika-dark.svg"><img alt="Yidika" src="media/card-yidika-light.svg" width="49.4%"></picture></a> <a href="https://github.com/runes-dev/rune"><picture><source media="(prefers-color-scheme: dark)" srcset="media/card-rune-dark.svg"><img alt="Rune" src="media/card-rune-light.svg" width="49.4%"></picture></a> <a href="https://github.com/Espoir-Loem/axiome"><picture><source media="(prefers-color-scheme: dark)" srcset="media/card-axiome-dark.svg"><img alt="Axiome" src="media/card-axiome-light.svg" width="49.4%"></picture></a>
+- **Status:** early. v0.3.0 on 3 December 2026, MIT. The compiled subset is small today and the README says so.
+- **Distribution:** installers for Linux x86_64, macOS (x86_64 and arm64) and Windows x86_64, with SHA-256 checksums verified before extraction.
+- **Measurements:** benchmarks are published with the machine and toolchain that produced them (`benchmarks/`).
+- **CI:** build, test and install-check workflows.
 
 &nbsp;
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="media/orgs-dark.svg"><img alt="Organizations I build in: NexyPy, Luilka, yidika-lab, runes-dev" src="media/orgs-light.svg" width="100%"></picture>
+**[Yidika](https://github.com/yidika-lab/yidika)**: a statically typed language you can run straight away or compile to native code. Written in Rust.
+
+- **Status:** v0.4.0 on 17 November 2026, MIT. Started in September 2023.
+- **Tooling:** a package registry, a lockfile (`yidi sync` installs exactly what `yidi.lock` records) and `yidi publish` for releases.
+- **Quality:** benchmarks (`benches/`, `benchmarks/`), tests, a changelog, a security policy and CI.
 
 &nbsp;
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="media/head-install-dark.svg"><img alt="Installation" src="media/head-install-light.svg" width="100%"></picture>
+**[Axiome](https://github.com/Espoir-Loem/axiome)**: a deterministic, frugal and verifiable neuro-symbolic AI, built from scratch with no pretrained model.
+
+- **Status:** early, Apache-2.0, no release yet.
+- **Method:** design decisions are written as RFCs and ADRs before the code and merged through pull requests.
+- **Quality:** an evaluation suite (`evals/`), tests and CI.
+
+&nbsp;
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="readme/head-try-dark.svg"><img alt="Try it" src="readme/head-try-light.svg" width="100%"></picture>
 
 ```bash
 uvx nexy new my-app
+cd my-app
+uv run nexy dev
 ```
-
-Scaffolds a Nexy project: your pages, your API and the client in one project, served by one server. Needs Python 3.12+ and [uv](https://docs.astral.sh/uv/).
 
 ```bash
 curl -fsSL https://runes-dev.github.io/rune/install.sh | sh
-```
-
-Installs Rune, a Python compiler and runtime written in Rust. Open a new terminal afterwards.
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/yidika-lab/yidika/main/install.sh | sh
-```
-
-Installs Yidika, a systems programming language for hardware-aware computing. Experimental.
-
-&nbsp;
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="media/head-commands-dark.svg"><img alt="Commands" src="media/head-commands-light.svg" width="100%"></picture>
-
-```bash
-nexy dev
-```
-
-Starts the development server on `http://localhost:3000`. Run it inside the project's virtual environment, or use `uv run nexy dev`.
-
-```bash
 rune main.py
 ```
 
-Compiles the supported subset of Python ahead of time through LLVM, caches the native binary and runs it. Everything else runs through the Python interpreter.
-
 ```bash
+curl -fsSL https://raw.githubusercontent.com/yidika-lab/yidika/main/install.sh | sh
 yidi fib.yk
 ```
-
-Compiles and runs a Yidika file.
-
-```bash
-axiome
-```
-
-Opens the REPL, after `pip install -e .` in the cloned repository. Add `--lang en` for English, or `--offline` to answer only from what it already knows.
-
-&nbsp;
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="media/head-stack-dark.svg"><img alt="What I build with. Python and Rust carry most of the code, TypeScript most of the interfaces. On the design side: Figma, design systems and user research, which I do myself instead of handing over." src="media/head-stack-light.svg" width="100%"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="media/stack-dark.svg"><img alt="Languages by share of code, and the frameworks and design tools I use" src="media/stack-light.svg" width="100%"></picture>
-
-&nbsp;
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="media/head-numbers-dark.svg"><img alt="In numbers" src="media/head-numbers-light.svg" width="100%"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="media/numbers-dark.svg"><img alt="150k+ Nexy downloads, 5,481 commits in 12 months, 6 organizations, docs in 12 languages" src="media/numbers-light.svg" width="100%"></picture>
-
-&nbsp;
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="media/head-how-dark.svg"><img alt="How I work" src="media/head-how-light.svg" width="100%"></picture>
-
-- **One person, both disciplines.** I draw the screen and I build it, so nothing gets lost between the two.
-- **Start from the real constraints.** Real users, real devices, real networks. I design from those, not from a template.
-- **Write it down before building it.** My larger projects start as an RFC or a decision record. Axiome is built that way.
-- **Make the tool when none exists.** That is how Nexy, Yidika and Rune started.
 
 &nbsp;
 
