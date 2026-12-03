@@ -5,13 +5,13 @@
 
 I design products, then I write the code that ships them. Most days that means a Figma file and a terminal open side by side, and no hand-off in between.
 
-I live in Brazzaville. I created **[Nexy](https://github.com/NexyPy/nexy)**, a Python framework that has passed 150,000 downloads on PyPI, and I build products for people here: a digital tontine, rental listings, a professional network for Congo and the DRC.
+I live in Brazzaville. I created **[Nexy](https://github.com/NexyPy/nexy)**, a Python framework that has passed 150,000 downloads on PyPI. Around it I am building a programming language, a compiler and a neuro-symbolic AI, all in the open.
 
 &nbsp;
 
 ## Selected work
 
-Tools first, because that is where I started. Products after, because that is why the tools exist.
+Four projects I care about most. A framework, a language, a compiler and an AI.
 
 <table>
 <tr>
@@ -20,15 +20,7 @@ Tools first, because that is where I started. Products after, because that is wh
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/runes-dev/rune"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rune-dark.svg"><img alt="Rune" src="assets/card-rune-light.svg"></picture></a></td>
-<td width="50%"><a href="https://github.com/Espoir-Loem/Mayela"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mayela-dark.svg"><img alt="Mayela" src="assets/card-mayela-light.svg"></picture></a></td>
-</tr>
-<tr>
 <td width="50%"><a href="https://github.com/Espoir-Loem/axiome"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-axiome-dark.svg"><img alt="Axiome" src="assets/card-axiome-light.svg"></picture></a></td>
-<td width="50%"><a href="https://github.com/patrick26-Developer/mitemo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mitemo-dark.svg"><img alt="Mitemo" src="assets/card-mitemo-light.svg"></picture></a></td>
-</tr>
-<tr>
-<td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-vuga-dark.svg"><img alt="Vuga" src="assets/card-vuga-light.svg"></picture></td>
-<td width="50%"><a href="https://github.com/Espoir-Loem/Pro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pro-dark.svg"><img alt="Pro" src="assets/card-pro-light.svg"></picture></a></td>
 </tr>
 </table>
 
@@ -68,7 +60,7 @@ I like to know where I actually am. This is my position among GitHub developers 
 ## How I work
 
 - **One person, both disciplines.** I draw the screen and I build it, so nothing gets lost between the two.
-- **Design for where it will run.** Mobile first, unstable networks, mobile money. Mitemo and Vuga start from those constraints, not from a template.
+- **Design for where it will run.** Mobile first, unstable networks, mobile money. I start from those constraints, not from a template.
 - **Write it down before building it.** My larger projects start as an RFC or a decision record. Axiome is built that way.
 - **Make the tool when none exists.** That is how Nexy, Yidika and Rune started.
 
