@@ -3,14 +3,14 @@
 <div align="center">
 
 I live in Brazzaville. I created **[Nexy](https://github.com/NexyPy/nexy)**, a Python framework that has passed 150,000 downloads on PyPI.<br>
-Around it I am building a programming language, a compiler and a neuro-symbolic AI, all in the open.
+Around it I am building a programming language, a Python compiler and runtime, and a neuro-symbolic AI, all in the open.
 
 </div>
 
 &nbsp;
 
 <h2 align="center">Selected work</h2>
-<p align="center">A framework, a language, a compiler and an AI.</p>
+<p align="center">A framework, a language, a runtime and an AI.</p>
 
 <table>
 <tr>
@@ -25,7 +25,7 @@ Around it I am building a programming language, a compiler and a neuro-symbolic 
 
 &nbsp;
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs-dark.svg"><img alt="Organizations I build in: NexyPy, Luilka, yidika-lab, runes-dev, Akieni Academy" src="assets/orgs-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs-dark.svg"><img alt="Organizations I build in: NexyPy, Luilka, yidika-lab, runes-dev" src="assets/orgs-light.svg" width="100%"></picture>
 
 &nbsp;
 
