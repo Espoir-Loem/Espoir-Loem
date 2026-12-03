@@ -9,16 +9,7 @@ Around it I am building a programming language, a Python compiler and runtime, a
 ## Selected work
 A framework, a language, a runtime and an AI.
 
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/NexyPy/nexy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nexy-dark.svg"><img alt="Nexy" src="assets/card-nexy-light.svg"></picture></a></td>
-<td width="50%"><a href="https://github.com/yidika-lab/yidika"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-yidika-dark.svg"><img alt="Yidika" src="assets/card-yidika-light.svg"></picture></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/runes-dev/rune"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rune-dark.svg"><img alt="Rune" src="assets/card-rune-light.svg"></picture></a></td>
-<td width="50%"><a href="https://github.com/Espoir-Loem/axiome"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-axiome-dark.svg"><img alt="Axiome" src="assets/card-axiome-light.svg"></picture></a></td>
-</tr>
-</table>
+<a href="https://github.com/NexyPy/nexy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nexy-dark.svg"><img alt="Nexy" src="assets/card-nexy-light.svg" width="49.4%"></picture></a> <a href="https://github.com/yidika-lab/yidika"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-yidika-dark.svg"><img alt="Yidika" src="assets/card-yidika-light.svg" width="49.4%"></picture></a> <a href="https://github.com/runes-dev/rune"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rune-dark.svg"><img alt="Rune" src="assets/card-rune-light.svg" width="49.4%"></picture></a> <a href="https://github.com/Espoir-Loem/axiome"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-axiome-dark.svg"><img alt="Axiome" src="assets/card-axiome-light.svg" width="49.4%"></picture></a>
 
 &nbsp;
 
